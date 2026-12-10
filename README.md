@@ -1,4 +1,4 @@
-## Heading Applied AI Solutions for Business and Technology<br>
+## Applied AI Solutions for Business and Technology<br>
 **Manasa Boreddy**<br>
 **Reflection section**<br>
 **What I learned across all modules**
